@@ -1,0 +1,6 @@
+d628849315ff3960a33afc40806f50204e39a0efaf018602c081a3a2f6492163  ./variants/murata/BCM4334B0.hcd
+4c9b49afd9f1fd959b654d373c729b7adbc77af621363bd3d070227bb1d470ba  ./variants/murata/brcmfmac4334-sdio.samsung,n710x.txt
+b60bdb897ccab8007529bb45c154e7f7c11ab4eb26e6d9c37f6de60df28f3af4  ./variants/semcosh/brcmfmac4334-sdio.samsung,n710x.txt
+8fcfe6aac6b9d2a9ebcc60d3d1a1a7a1bc5b68fb5aa3f94b6d49c74934576080  ./vendor/firmware/brcm/BCM4334B0.hcd
+13f31ad595656c8ed692b049c2cbc7476eae72da7e0b098ec46c1e78e9aba322  ./vendor/firmware/brcm/brcmfmac4334-sdio.bin
+ac602e20bcc280e96ffc1e151b3c55e7876cd62716c4d90b5c86ba9c0c76680a  ./vendor/firmware/brcm/brcmfmac4334-sdio.samsung,n710x.txt
